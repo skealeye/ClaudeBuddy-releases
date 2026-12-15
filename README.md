@@ -94,6 +94,18 @@ Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
 
+### 2.1.2
+
+- The level number on the card now lines up with the "Level" label and matches its size.
+
+### 2.1.1
+
+- The log now notes when Claude Buddy quits, so a normal quit can be told apart from Windows closing it.
+
+### 2.1.0
+
+- Cloudy, rainy, stormy and snowy skies now get dark at night.
+
 ### 2.0.6
 
 - The 5-hour and weekly limits always show when they reset. When the reading is a few minutes old (Claude Code
