@@ -94,6 +94,10 @@ Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
 
+### 2.1.3
+
+- The weekly and 5-hour limit meters no longer drop back to an old reading sent by an idle Claude Code session.
+
 ### 2.1.2
 
 - The level number on the card now lines up with the "Level" label and matches its size.
