@@ -94,6 +94,10 @@ Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
 
+### 2.1.4
+
+- The weekly limit meter now follows Claude's figure when it drops mid-week, instead of sticking at its highest reading.
+
 ### 2.1.3
 
 - The weekly and 5-hour limit meters no longer drop back to an old reading sent by an idle Claude Code session.
