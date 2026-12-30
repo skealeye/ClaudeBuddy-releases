@@ -58,7 +58,8 @@ Every buddy is rolled when its egg is laid, and no two grow up quite the same:
 
 **Quiet hours** (23:00–08:00 by default; change them in Settings) slow hunger to a quarter, so your buddy won't
 starve while you sleep. The catch: tokens spent during quiet hours earn only a quarter of the XP. Going away for a
-while? Turn on **Daycare** to pause hunger, aging and XP altogether.
+while? Turn on **Daycare** to pause hunger, aging and XP altogether. And when you hit your 5-hour or weekly limit, hunger
+waits until the limit resets: you can't feed your buddy, so it won't go hungry.
 
 ## Requirements
 
@@ -93,6 +94,11 @@ Windows Settings → Apps → Installed apps → **Claude Buddy** → Uninstall.
 Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
+
+### 2.2.0
+
+- Your buddy no longer gets hungry while you're at your 5-hour or weekly limit, since there's no way to feed it.
+  It shows "Resting.." until the limit resets.
 
 ### 2.1.4
 
