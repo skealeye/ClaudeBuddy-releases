@@ -95,6 +95,11 @@ Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
 
+### 2.3.0
+
+- Max out your buddy and you can prestige: it starts over as an egg, keeps its history, and comes back
+  rarer with a badge. Lose the buddy and you lose the badge.
+
 ### 2.2.0
 
 - Your buddy no longer gets hungry while you're at your 5-hour or weekly limit, since there's no way to feed it.
