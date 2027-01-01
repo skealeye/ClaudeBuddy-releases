@@ -95,6 +95,12 @@ Code. You can keep your buddy and graveyard (the default) or delete them.
 
 ## What's new
 
+### 2.4.0
+
+- Prestiging can bring a new colour and species, so each rebirth is a new character (it keeps its name and
+  history).
+- A Legendary that hatched from the one-in-25,000 egg still says so on its grave after it prestiges.
+
 ### 2.3.0
 
 - Max out your buddy and you can prestige: it starts over as an egg, keeps its history, and comes back
